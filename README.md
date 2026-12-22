@@ -192,12 +192,13 @@ I'm eager to apply my technical knowledge to real-world challenges, collaborate 
 
 ## 🤝 Connect With Me
 
+
 💼 [LinkedIn](https://www.linkedin.com/in/gayathrigollapalli/)
 
 💻 [GitHub](https://github.com/gayathrigollapalli613-ops)
 
 📧 [Email](https://mail.google.com/mail/?view=cm&fs=1&to=gollpalligayathri@gmail.com)
----
+
 
 ⭐ Thanks for visiting my profile!
 
