@@ -196,7 +196,7 @@ I'm eager to apply my technical knowledge to real-world challenges, collaborate 
 
 💻 [GitHub](https://github.com/gayathrigollapalli613-ops)
 
-📧 [Email](mailto:gollpalligayathri@gmail.com)
+📧 [gollpalligayathri@gmail.com](mailto:gollpalligayathri@gmail.com)
 
 ---
 
