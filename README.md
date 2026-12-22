@@ -154,7 +154,7 @@ Specialization: Artificial Intelligence and Machine Learning
 
 ---
 
-## 📚 Currently Learning
+## 📚 Professional Development
 
 - Advanced SQL for Data Analysis
 - Power BI and DAX
@@ -195,6 +195,8 @@ I'm eager to apply my technical knowledge to real-world challenges, collaborate 
 💼 [LinkedIn](https://www.linkedin.com/in/gayathrigollapalli/)
 
 💻 [GitHub](https://github.com/gayathrigollapalli613-ops)
+
+📧 [Email](mailto:gollpalligayathri@gmail.com)
 
 ---
 
